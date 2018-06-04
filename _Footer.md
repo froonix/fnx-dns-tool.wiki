@@ -1,0 +1,1 @@
+[fnx-dns-tool](https://github.com/froonix/fnx-dns-tool/wiki) Wiki
